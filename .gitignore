@@ -1,0 +1,37 @@
+# Local build output and dependencies
+**/bin/
+**/obj/
+**/node_modules/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+src/root2rise-web/dist/
+src/Root2Rise.Api/wwwroot/
+src/root2rise-web/test-results/
+src/root2rise-web/playwright-report/
+.test-data/
+
+# Local databases, user data, generated keys, and test artifacts
+*.db
+*.db-shm
+*.db-wal
+settings.local.json
+Root2Rise-keys/
+TestResults/
+
+# Local environment values and secrets
+.env
+.env.*
+!.env.example
+# Standard .NET and Visual Studio user/build files
+.vs/
+[Bb]in/
+[Oo]bj/
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.nupkg
+**/packages/*
+

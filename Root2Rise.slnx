@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Root2Rise.Api/Root2Rise.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Root2Rise.Api.Tests/Root2Rise.Api.Tests.csproj" />
+  </Folder>
+</Solution>

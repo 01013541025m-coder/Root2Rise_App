@@ -1,0 +1,1 @@
+html{min-width:320px;scroll-behavior:smooth}body{min-width:320px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--r2r-border-9fbb8d);outline-offset:2px}img{max-width:100%}::selection{background:var(--r2r-bg-dce9d3);color:var(--r2r-fg-304b2f)}

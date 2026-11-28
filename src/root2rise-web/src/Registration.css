@@ -1,0 +1,27 @@
+.password-requirements {
+  margin: -8px 0 2px;
+  padding-inline-start: 18px;
+  color:var(--r2r-fg-596653);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.registration-errors {
+  border:1px solid var(--r2r-border-d99292);
+  border-radius:9px;
+  background:var(--r2r-bg-fff4f3);
+  color:var(--r2r-fg-a22626);
+  padding: 10px 13px;
+  font-size: 13px;
+}
+
+.registration-errors ul { margin: 0; padding-inline-start: 18px; }
+
+.soil-live-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 20px 0; }
+.soil-live-fields .field-label small { color:var(--r2r-fg-66715f); font-weight: 400; }
+.soil-result { margin: 16px 0; border:1px solid var(--r2r-border-b7cba9); border-radius:12px; background:var(--r2r-bg-f3f8ef); padding: 16px; }
+.soil-result h3 { margin: 5px 0; text-transform: capitalize; }
+.soil-error { margin: 12px 0; color:var(--r2r-fg-a22626); }
+.soil-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+@media (max-width: 560px) { .soil-live-fields { grid-template-columns: 1fr; } }
