@@ -323,6 +323,7 @@ app.MapPost("/api/admin/calendar", async (CalendarEntry item, AppDbContext db) =
 app.MapDelete("/api/admin/calendar/{id:int}", async (int id, AppDbContext db) => { var x = await db.CalendarEntries.FindAsync(id); if (x is null) return Results.NotFound(); db.CalendarEntries.Remove(x); await db.SaveChangesAsync(); return Results.NoContent(); }).RequireAuthorization("Admin");
 
 if (Directory.Exists(app.Environment.WebRootPath)) app.MapFallbackToFile("index.html");
+app.MapGet("/", () => Results.Ok(new { status = "ok", message = "Root2Rise is live" }));
 app.Run();
 
 static bool TryCoordinates(string? location, out double latitude, out double longitude)
